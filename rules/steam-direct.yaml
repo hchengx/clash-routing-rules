@@ -1,0 +1,8 @@
+payload:
+  - DOMAIN,alibaba.cdn.steampipe.steamcontent.com
+  - DOMAIN,dl.steam.clngaa.com
+  - DOMAIN,client-update.queniuqe.com
+  - DOMAIN,st.dl.bscstorage.net
+  - DOMAIN,st.dl.eccdnx.com
+  - DOMAIN,st.dl.pinyuncloud.com
+  - DOMAIN-SUFFIX,steamchina.com
